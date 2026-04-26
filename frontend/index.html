@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">📊 E-Commerce Sales Dashboard</h1>
+
+<!-- KPI Cards -->
+<div class="kpi-container">
+    <div class="card">
+        <h3>Total Sales</h3>
+        <p>₹ <span id="sales">0</span></p>
+    </div>
+
+    <div class="card">
+        <h3>Total Orders</h3>
+        <p><span id="orders">0</span></p>
+    </div>
+
+    <div class="card">
+        <h3>Avg Order Value</h3>
+        <p>₹ <span id="aov">0</span></p>
+    </div>
+
+    <div class="card">
+        <h3>Monthly Growth</h3>
+        <p><span id="growth">0</span>%</p>
+    </div>
+</div>
+<!-- Charts -->
+<div class="chart-container">
+    <div class="chart-box">
+        <h2>Sales Trend</h2>
+        <canvas id="salesChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h2>Top Categories</h2>
+        <canvas id="categoryChart"></canvas>
+    </div>
+</div>
+
+<!-- Report Section -->
+<div class="report-section">
+    <h2>Generate Report</h2>
+    <input type="date" id="start">
+    <input type="date" id="end">
+    <button onclick="generateReport()">Download Report</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+<div class="card">
+    <h3>Monthly Growth</h3>
+    <p><span id="growth">0</span>%</p>
+</div>
