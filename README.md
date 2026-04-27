@@ -1,25 +1,58 @@
-# E-Commerce Sales Insights Dashboard
+# 🛒 E-Commerce Sales Insights Dashboard
 
-## Overview
-A web-based dashboard for analyzing e-commerce sales data and generating reports.
+## 📊 Overview
+This project is a web-based dashboard designed to analyze and visualize e-commerce sales data. It helps in understanding business performance through key metrics, charts, and reports.
 
-## Features
-- KPI Metrics (Sales, Orders, AOV)
-- Sales Trend Chart
-- Top Categories Chart
-- PDF Report Download
+---
 
-## Tech Stack
-- Python (Flask)
-- Pandas
-- HTML, CSS, JavaScript
-- Chart.js
+## 🚀 Features
+- 📈 KPI Metrics (Total Sales, Total Orders, Average Order Value)
+- 📊 Sales Trend Visualization (Monthly Analysis)
+- 🏷️ Category-wise Sales Insights
+- 📄 PDF Report Generation
+- 🔍 Date Range Filtering
 
-## Run Project
-cd backend
-python app.py
+---
 
-Open frontend/index.html using Live Server
+## 🛠️ Tech Stack
+- **Backend:** Flask (Python)
+- **Data Processing:** Pandas
+- **Frontend:** HTML, CSS, JavaScript
+- **Visualization:** Chart.js
+- **Report Generation:** FPDF
 
-## Author
-Sinchana
+---
+
+## 📸 Screenshots
+
+### 📌 Dashboard
+
+![Dashboard](screenshots/dashboard.jpeg)
+
+
+### 📌 Report Output
+![Report](screenshots/report.png)
+
+ecommerce-dashboard/
+│
+├── backend/
+│   └── app.py
+│
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── data/
+│   └── orders.csv
+│
+├── reports/
+│   └── report.pdf
+│
+├── screenshots/
+│   ├── dashboard.jpeg
+│   ├── chart.jpeg
+│   └── report.jpeg
+│
+├── README.md
+└── .gitignore
